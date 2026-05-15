@@ -1,0 +1,35 @@
+.container{
+    width: 100vw;
+    height:100vh ;
+    border: 2px solid black;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.box{
+    width: 260px;
+    height: 200px;
+    background-color: aquamarine;
+    transition-duration: 4s;
+    transition-property: all;
+    transition-delay: 1s;
+    transition-timing-function: linear;
+
+}
+.box:hover{
+    /*ansform:rotate(45deg);
+    transform:scale(2);*/
+    transform: rotate(-130deg);
+    transform: skew(45);
+    transform: translate(550px,500px,-450px);
+
+
+
+
+}
+
+p{
+    font-size:24px;
+}

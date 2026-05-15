@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 100%;
+            width: 100vw;
+            overflow: none;
+            background: #EEAECA;
+            background: radial-gradient(circle, rgba(238, 174, 202, 0.53) 0%, rgba(148, 187, 233, 1) 100%);
+
+        }
+        .navcontainer{
+            
+            width: 100vw;
+            min-height: 70px;
+            display: flex;
+            background: #22C1C3;
+            background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(38, 237, 237, 1) 11%, rgba(253, 187, 45, 0) 100%);
+            
+            align-items:center; 
+
+        }
+        p{
+            color: white;
+            font-size: 25px;
+            margin-top: 50px;
+        }
+        nav{
+            width: 100vw;
+        }
+        .navlist{
+            width: 100vw;
+            list-style: none;
+            font-size: 26PX;
+            display: flex;
+            justify-content: space-around;
+            align-items: end;
+            
+
+        }
+        a{
+            text-decoration: none;
+        }
+        .navitem{
+            display:flex ;
+            gap: 30px;
+            color: white;
+
+        }
+
+        .footerbox{
+            background-color: #0093E9;
+            width: 100vw;
+            min-height: 40px;
+            text-align: center;
+
+        }
+        .footerbox p{
+            color: aliceblue;
+            font-size:20px ;
+            display:flex;
+            justify-content: center;
+
+
+        }
+
+        .contentbox{
+            width: 70%;
+            margin: auto;
+            /*border: 1px solid black;*/
+            background-color: white;
+            box-shadow: 1px 1px 30px black;
+            padding: 5px; 
+        }
+        img{
+            width: 360px;
+            height: 320px;
+        }
+        .item{
+            display: flex;
+            justify-content: space-around;
+            margin: 40px;
+            gap: 30px;
+        }
+        h2{
+            /*border: 1px solid black;*/
+            background-color:azure;
+            width: 40%;
+        }
+        .boxleft{
+
+        }
+
+        .ingbox{
+            font-style: italic;
+        }
+        .rightbox img{
+            transition-property: all;
+            transition-duration: 3s;
+            transition-timing-function: linear;
+
+        }
+        .rightbox img:hover{
+            transform: scale(1.2);
+
+        }
+        .rightbox.overlay{
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: cadetblue;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            opacity: 0;
+
+        }
+        .rightbox:hover .overlay{
+            opacity:1 ;
+        }
+        .rightbox.overlay span{
+            font-size: 1rem; ;
+
+        }
+
+
+
+        
+
+
+
+
+
+    </style>
+
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="navcontainer">
+                <nav>
+                    <ul class="navlist">
+                        <li claas="navlogo">
+                              <p>Shraddha dhabaa </p>
+                            
+                        </li>
+                        <li>
+                            <div class="navitem">
+                                <a href="#">Home</a>
+                                <a href="#">Contact</a>
+                                <a href="#">About</a>
+                            </div>
+
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+        </header>
+
+        <main>
+            <div class="contentbox">
+                <section>
+                    <div class="item">
+                    <div class="leftbox">
+                        <h2>Galub jamun</h2>
+                        <h3>Ingredients</h3>
+                        <ul class="ingbox">
+                            <li>Suger</li>
+                            <li>bread</li>
+                            <li>Oil</li>
+                        </ul>
+                        <div>
+                            <h2>Recipe</h2>
+                            <ol>
+                                <li>Gulab jamun is a popular dessert that originated in the Indian subcontinent and is now enjoyed all over the world</li>
+                                <li>The recipe I am sharing today is the one I grew up eating in Pakistan.</li>
+                                <li>Easy Homemade Gulab Jamun picture of zohaModified: Jul 26, 2023 published: Apr 14, 2023 by Zoha </li>
+                                
+                            </ol>
+
+                        </div>
+                        
+                
+
+                    </div>
+                    <div class="rightbox">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.nTL7r_LBTMbhl3IGFbPUwgHaGu?w=660&h=600&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                        <div class="overlay">
+                            <span>
+                                Click here to buy
+                            </span>
+
+                    </div>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="item">
+                    <div class="leftbox">
+                        <h2>Jalebi</h2>
+                        <h3>Ingredients</h3>
+                        <ul class="ingbox">
+                            <li>Suger</li>
+                            <li>bread</li>
+                            <li>Oil</li>
+                        </ul>
+                        <div>
+                            <h2>Recipe</h2>
+                            <ol>
+                                <li>One of the beloved and most recognizable Indian treats that is loved all over the world is jalebi.</li>
+                                <li>The recipe I am sharing today is the one I grew up eating in Pakistan.</li>
+                                <li>This delicious treat consists of a fermented batter made with baking soda, gram flour (besan), and all-purpose flour (maida)</li>
+                                
+                            </ol>
+
+                        </div>
+                        
+                
+
+                    </div>
+                    <div class="rightbox">
+                        <img src="https://bing.com/th?id=OSK.b18327794f606f157fc6102494b9f12d" alt="">
+                        <div class="overlay">
+                            <span>
+                                Click here to buy
+                            </span>
+                        
+
+                    </div>
+                    </div>
+                </section>
+
+                
+                <section>
+                    <div class="item">
+                    <div class="leftbox">
+                        <h2>ghewar</h2>
+                        <h3>Ingredients</h3>
+                        <ul class="ingbox">
+                            <li>Suger</li>
+                            <li>bread</li>
+                            <li>cream</li>
+                            <li>Oil</li>
+                        </ul>
+                        <div>
+                            <h2>Recipe</h2>
+                            <ol>
+                                <li>One of the beloved and most recognizable Indian treats that is loved all over the world is jalebi.</li>
+                                <li>The recipe I am sharing today is the one I grew up eating in Pakistan.</li>
+                                <li>This delicious treat consists of a fermented batter made with baking soda, gram flour (besan), and all-purpose flour (maida)</li>
+                                
+                            </ol>
+
+                        </div>
+                        
+                
+
+                    </div>
+                    <div class="rightbox">
+                        <img src="https://img.freepik.com/premium-photo/ghewar-sweet-food_57665-11352.jpg?w=2000" alt="">
+                        <div class="overlay">
+                            <span>
+                                Click here to buy
+                            </span>
+
+                        </div>
+
+                    </div>
+                    </div>
+                </section>
+
+
+            </div>
+        </main>
+
+        <footer class="footerbox">
+            <p>
+                Copyright &copy; shraddha dhabaa Pvt ltd 2024 All right Reserved.
+            </p>
+        </footer>
+    </div>
+    
+
+
+</body>
+</html>

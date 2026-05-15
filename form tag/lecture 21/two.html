@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        .container{
+            background-color: aquamarine;
+            border: 2px solid black;
+            display:flex;
+            flex-direction: row;
+            width: 1000px;
+            padding: 5px;
+            margin: 10px;
+
+            
+
+        }
+        .boxleft{
+            background-color: azure;
+            border: 2px solid black;
+            margin: 10px;
+            padding: 5px;
+            width:47%;
+            display:flex;
+            flex-direction: column;
+
+
+        }
+        .boxright{
+            background-color: rgb(170, 231, 211);
+            border: 2px;
+            margin: 10px;
+            padding: 5px;
+            width: 450px;
+            height: 400px;
+            background-image: url(Ranjit.jpg);
+            background-size: cover;
+        }
+        /*img{
+            width: 550px;
+            
+        }*/
+        p{
+            border: 2px solid black;
+        }
+        @media (max-width:500px){
+            .container{
+                flex-direction: column;
+            }
+
+        }
+
+
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="boxleft">
+
+            <p>Welcome to the spirituial world</p>
+            <p>Have some fact and reality</p>
+        </div>
+
+        <div class="boxright">
+            <!--<img src="Ranjit.jpg" alt="car">-->
+            
+        </div>
+
+    </div>
+    
+
+
+
+</body>
+</html>
